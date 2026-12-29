@@ -7,6 +7,8 @@ Logic Mojo EDA case study. The goal is to find the variables that best separate 
 - `EDA_Risk_analytics_in_banking_and_financial_services.ipynb`: the full analysis in Python (code, plots and explanations)
 - `EDA - Risk analytics in banking and financial services.pdf`: summary presentation of the findings
 - `EDA - Risk analytics in banking and financial services presentation.pptx` : summary presentation of the findings in powerpoint
+- - `columns_description.csv`: data dictionary describing every column
+- `Logic Mojo EDA assignment`: the original assignment brief from Logic Mojo
 
 ## Approach
 
@@ -31,7 +33,7 @@ The data files (`application_data.csv`, `previous_application.csv`, `columns_des
 
 Open the notebook in Google Colab, upload or mount the three data files, and run all cells in order.
 
-[Open in Colab](https://colab.research.google.com/github/Ranjan-Segu/logicmojo/blob/main/Assignments/EDA - Risk analytics in banking and financial services/EDA_Risk_analytics_in_banking_and_financial_services.ipynb)
+[Open in Colab](https://colab.research.google.com/github/Ranjan-Segu/LogicMojo-AI-ML-April26-Ranjan_Segu/blob/main/Assignments/EDA - Risk analytics in banking and financial services/EDA_Risk_analytics_in_banking_and_financial_services.ipynb)
 
 ## Tools
 
